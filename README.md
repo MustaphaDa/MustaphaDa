@@ -38,18 +38,6 @@ Networking        socket · TCP/IP · protocol design
 Tooling           Git · Linux · Bash · VS Code
 ```
 
-**Other Languages** — C++ · C#
-
----
-
-## Featured Projects
-
-| Project | Description | Tech |
-|---|---|---|
-| [Conveyor Belt PID Simulation](https://github.com/MustaphaDa/Conveyor-Belt-Simulation-with-PID-Control) | Real-time simulation of a conveyor belt controlled by a PID algorithm. Tracks error over time and adjusts motor speed dynamically | Python |
-| [Adaptive PID Controller](https://github.com/MustaphaDa/Adaptive-PID-Controller-with-Error-Based-Parameter-Adjustment) | Self-tuning PID controller that adjusts its own gains based on measured error — goes beyond fixed-gain systems | Python |
-| [SUMO Automation (Linux)](https://github.com/MustaphaDa/sumo_automation_lunix_version) | Python automation scripts for the SUMO traffic simulator. Handles scenario setup, execution, and data collection | Python |
-| [ChatApp — TCP/IP](https://github.com/MustaphaDa/ChatApp-C) | Multi-client chat server built in C# using raw TCP/IP sockets | C# |
-| [Bouncing Circle](https://github.com/MustaphaDa/bouncing-circle) | Physics-based bouncing simulation | C++ |
+**Other Languages** — C++ · C# -
 
 ---
