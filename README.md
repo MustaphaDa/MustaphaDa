@@ -1,7 +1,7 @@
 <h1 align="center">Mustapha Daouane</h1>
 
 <p align="center">
-  Computer Science Engineering Student · Aspiring Software & Network Engineer · Göttingen, Germany
+  Computer Science Engineering Student · Python Developer · Göttingen, Germany
 </p>
 
 <p align="center">
@@ -18,20 +18,28 @@
 
 ## About Me
 
-I'm a Computer Science Engineering student with a strong interest in **control systems**, **network programming**, and **automation**. I enjoy turning theoretical concepts into real working projects — from PID controllers to chat applications built on raw TCP/IP.
+I'm a Computer Science Engineering student focused on **Python development**, **data analysis**, and **automation**. I like building projects that solve real problems — whether that's processing data, simulating control systems, or automating workflows on Linux.
 
 - Studying Computer Science Engineering in Göttingen, Germany
-- Currently working on my portfolio and expanding my open-source contributions
-- Learning more about embedded systems, full-stack development, and network protocols
-- Actively looking for software / network engineering internships
+- Focused on Python for data analysis, automation, and control systems
+- Learning more about data science, embedded systems, and network protocols
+- Actively looking for software / data engineering internships
 
 ---
 
-## Tech Stack
+## Skills
 
-**Languages** — Python · C++ · C# · Bash
+**Python Ecosystem**
 
-**Areas** — TCP/IP Networking · PID Control Systems · Linux · Automation · Git
+```
+Data Analysis     pandas · numpy · matplotlib · scipy
+Automation        subprocess · paramiko · os · threading
+Control Systems   PID implementation · simulation · real-time loops
+Networking        socket · TCP/IP · protocol design
+Tooling           Git · Linux · Bash · VS Code
+```
+
+**Other Languages** — C++ · C#
 
 ---
 
@@ -39,20 +47,22 @@ I'm a Computer Science Engineering student with a strong interest in **control s
 
 | Project | Description | Tech |
 |---|---|---|
-| [Conveyor Belt PID Simulation](https://github.com/MustaphaDa/Conveyor-Belt-Simulation-with-PID-Control) | Real-time conveyor belt simulation with a PID controller applied to industrial automation | Python |
-| [ChatApp — TCP/IP](https://github.com/MustaphaDa/ChatApp-C) | Multi-client chat application built with C# over raw TCP/IP sockets | C# |
-| [Adaptive PID Controller](https://github.com/MustaphaDa/Adaptive-PID-Controller-with-Error-Based-Parameter-Adjustment) | Error-based adaptive tuning of PID parameters in real time | Python |
-| [SUMO Automation (Linux)](https://github.com/MustaphaDa/sumo_automation_lunix_version) | Traffic simulation automation scripts for the SUMO simulator on Linux | Python |
-| [Bouncing Circle](https://github.com/MustaphaDa/bouncing-circle) | Physics-based bouncing circle simulation | C++ |
+| [Conveyor Belt PID Simulation](https://github.com/MustaphaDa/Conveyor-Belt-Simulation-with-PID-Control) | Real-time simulation of a conveyor belt controlled by a PID algorithm. Tracks error over time and adjusts motor speed dynamically | Python |
+| [Adaptive PID Controller](https://github.com/MustaphaDa/Adaptive-PID-Controller-with-Error-Based-Parameter-Adjustment) | Self-tuning PID controller that adjusts its own gains based on measured error — goes beyond fixed-gain systems | Python |
+| [SUMO Automation (Linux)](https://github.com/MustaphaDa/sumo_automation_lunix_version) | Python automation scripts for the SUMO traffic simulator. Handles scenario setup, execution, and data collection | Python |
+| [ChatApp — TCP/IP](https://github.com/MustaphaDa/ChatApp-C) | Multi-client chat server built in C# using raw TCP/IP sockets | C# |
+| [Bouncing Circle](https://github.com/MustaphaDa/bouncing-circle) | Physics-based bouncing simulation | C++ |
 
 ---
 
-## GitHub Stats
+## What I'm Working On
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=MustaphaDa&show_icons=true&theme=default&hide_border=true&count_private=true" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MustaphaDa&layout=compact&theme=default&hide_border=true" width="48%" />
-</p>
+Right now I'm deepening my Python skills in these areas:
+
+- **Data analysis** — working with pandas and matplotlib to process and visualize real datasets
+- **Simulation** — building more advanced control system models with numerical methods
+- **Automation** — writing scripts that reduce manual work in development and research workflows
+- **Full-stack** — building and deploying a portfolio project end to end
 
 ---
 
@@ -60,8 +70,8 @@ I'm a Computer Science Engineering student with a strong interest in **control s
 
 - [x] Build real-world projects in Python, C++, and C#
 - [x] Contribute to open source
-- [ ] Land a software / network engineering internship
-- [ ] Deepen knowledge in embedded systems and control theory
+- [ ] Land a data / software engineering internship
+- [ ] Complete a full data analysis project with a public dataset
 - [ ] Build and deploy a full-stack portfolio project
 
 ---
@@ -70,9 +80,3 @@ I'm a Computer Science Engineering student with a strong interest in **control s
 
 Portfolio: [daouanemustaphaportfolio1-production.up.railway.app](https://daouanemustaphaportfolio1-production.up.railway.app/)  
 LinkedIn: [linkedin.com/in/daouane](https://linkedin.com/in/daouane)
-
----
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=MustaphaDa&color=1D9E75&style=flat-square" alt="Profile views" />
-</p>
