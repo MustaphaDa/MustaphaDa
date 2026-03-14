@@ -1,7 +1,7 @@
 <h1 align="center">Mustapha Daouane</h1>
 
 <p align="center">
-  Computer Science Engineering Student · Python Developer · Göttingen, Germany
+  MSc Applied Data Science Student ·  Data Analytics & Research · Göttingen, Germany
 </p>
 
 <p align="center">
@@ -11,16 +11,15 @@
   <a href="https://linkedin.com/in/daouane" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <img src="https://img.shields.io/badge/Open%20to%20Internships-1D9E75?style=for-the-badge&logoColor=white" />
 </p>
 
 ---
 
 ## About Me
 
-I'm a Computer Science Engineering student focused on **Python development**, **data analysis**, and **automation**. I like building projects that solve real problems — whether that's processing data, simulating control systems, or automating workflows on Linux.
+I'm a Computer Science Engineering student focused on **Python development**, **data analysis**, and **automation**. I like building projects that solve real problems: whether that's processing data, simulating control systems, or automating workflows on Linux.
 
-- Studying Computer Science Engineering in Göttingen, Germany
+- Studying Applied Data Science in Göttingen, Germany
 - Focused on Python for data analysis, automation, and control systems
 - Learning more about data science, embedded systems, and network protocols
 - Actively looking for software / data engineering internships
@@ -54,29 +53,3 @@ Tooling           Git · Linux · Bash · VS Code
 | [Bouncing Circle](https://github.com/MustaphaDa/bouncing-circle) | Physics-based bouncing simulation | C++ |
 
 ---
-
-## What I'm Working On
-
-Right now I'm deepening my Python skills in these areas:
-
-- **Data analysis** — working with pandas and matplotlib to process and visualize real datasets
-- **Simulation** — building more advanced control system models with numerical methods
-- **Automation** — writing scripts that reduce manual work in development and research workflows
-- **Full-stack** — building and deploying a portfolio project end to end
-
----
-
-## Goals — 2025 / 2026
-
-- [x] Build real-world projects in Python, C++, and C#
-- [x] Contribute to open source
-- [ ] Land a data / software engineering internship
-- [ ] Complete a full data analysis project with a public dataset
-- [ ] Build and deploy a full-stack portfolio project
-
----
-
-## Get in Touch
-
-Portfolio: [daouanemustaphaportfolio1-production.up.railway.app](https://daouanemustaphaportfolio1-production.up.railway.app/)  
-LinkedIn: [linkedin.com/in/daouane](https://linkedin.com/in/daouane)
