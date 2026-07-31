@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://daouanemustaphaportfolio1-production.up.railway.app/" target="_blank">
+  <a href="https://www.daouanemustapha.com" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" />
   </a>
   <a href="https://linkedin.com/in/daouane" target="_blank">
